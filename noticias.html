@@ -34,10 +34,40 @@
 <main class="wrap">
 
   <section>
-    <h2><span class="tag">Atualizado em</span>03/12/2026</h2>
+    <h2><span class="tag">Atualizado em</span>04/12/2026</h2>
     <p class="muted">Cada item traz um resumo curto e o link para o conteúdo principal. Itens mais recentes no topo.</p>
 
     <ul class="links">
+
+      <li>
+        <a href="https://openrouter.ai/blog/tutorials/agent-memory/" target="_blank" rel="noopener">OpenRouter compara quatro arquiteturas de memória e expõe falhas na contagem de eventos</a>
+        <div class="desc">Novidade automática · 04/12/2026</div>
+        <div class="resumo">
+          <div class="src">Resumo</div>
+          <p>Em 04/12/2026, a OpenRouter publicou um experimento com 12 sessões sintéticas e três modelos, comparando histórico completo, notas resumidas, recuperação de mensagens e a combinação das duas últimas técnicas. As alternativas compactas tiveram acerto semelhante ao histórico completo com muito menos contexto enviado. Contar eventos entre sessões foi a principal dificuldade, e um arquivo JSON mantido pelo próprio modelo não resolveu o problema. A amostra é pequena e não demonstra superioridade geral de uma arquitetura.</p>
+          <div class="ins"><b>Por que importa:</b> ajuda a separar lembrança de fatos de registro operacional: um AI OS pode usar notas e recuperação para continuidade, mas deve consultar eventos registrados pela aplicação quando precisa de contagens e totais exatos.</div>
+        </div>
+      </li>
+
+      <li>
+        <a href="https://www.vals.ai/benchmarks/vibe-code-v1-1-1" target="_blank" rel="noopener">Vibe Code Bench endurece avaliação de aplicativos gerados por IA e revisa falhas dos testes</a>
+        <div class="desc">Novidade automática · 04/12/2026</div>
+        <div class="resumo">
+          <div class="src">Resumo</div>
+          <p>Lançada em 23/11/2026 e com resultados atualizados em 03/12, a versão 1.1.1 do Vibe Code Bench exige que todos os passos de um teste de interface sejam concluídos, em vez do limiar anterior de 90%. Um segundo modelo revisa evidências de verificações malsucedidas para reduzir erros do avaliador. Os aplicativos da rodada anterior foram reavaliados sem serem reconstruídos, portanto mudanças de pontuação refletem a nova avaliação, não necessariamente progresso dos modelos.</p>
+          <div class="ins"><b>Por que importa:</b> dá um critério concreto para avaliar vibe coding: não basta gerar uma tela convincente, é preciso demonstrar fluxos completos funcionando e distinguir defeitos do aplicativo de falhas da própria ferramenta de testes.</div>
+        </div>
+      </li>
+
+      <li>
+        <a href="https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context" target="_blank" rel="noopener">Google Cloud demonstra contexto semântico para agentes consultarem dados entre nuvens</a>
+        <div class="desc">Novidade automática · 04/12/2026</div>
+        <div class="resumo">
+          <div class="src">Resumo</div>
+          <p>Em 01/12/2026, o Google Cloud publicou um laboratório que reúne definições de métricas do Snowflake e do Databricks no Knowledge Catalog e as conecta a tabelas consultáveis pelo BigQuery. No exemplo com dados fictícios, o Gemini Enterprise calcula receita incorretamente sem as definições de negócio e passa a usar a métrica oficial quando recebe esse contexto. A integração com o catálogo e os conjuntos de contexto apresentados estão em Preview.</p>
+          <div class="ins"><b>Por que importa:</b> mostra context engineering além da busca de documentos: um AI OS empresarial precisa fornecer definições, relações entre sistemas e permissões para evitar que um agente invente o significado das métricas que consegue consultar.</div>
+        </div>
+      </li>
 
       <li>
         <a href="https://arxiv.org/abs/2612.01681" target="_blank" rel="noopener">Self-Context propõe grafos e compactação reversível para agentes em tarefas longas</a>
