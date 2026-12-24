@@ -34,10 +34,20 @@
 <main class="wrap">
 
   <section>
-    <h2><span class="tag">Atualizado em</span>23/12/2026</h2>
+    <h2><span class="tag">Atualizado em</span>24/12/2026</h2>
     <p class="muted">Cada item traz um resumo curto e o link para o conteúdo principal. Itens mais recentes no topo.</p>
 
     <ul class="links">
+
+      <li>
+        <a href="https://dagster.io/blog/context-engineering-for-ai-agents" target="_blank" rel="noopener">Dagster demonstra que validar a atualização do contexto não basta para impedir respostas com regras antigas</a>
+        <div class="desc">Novidade automática · 24/12/2026</div>
+        <div class="resumo">
+          <div class="src">Resumo</div>
+          <p>Em experimento publicado em 21/12/2026, a Dagster alterou uma política fictícia de teste gratuito de 30 para 14 dias e mostrou um agente continuando a citar a versão antiga. Uma verificação bloqueou a reconstrução do índice quando o importador perdeu informações, mas não impediu o uso da cópia desatualizada. A aplicação só deixou de responder com o prazo antigo após comparar a versão da fonte com a registrada no índice e suspender a chamada ao modelo quando havia divergência. O relato usa três documentos e falhas simuladas, não uma avaliação de produção.</p>
+          <div class="ins"><b>Por que importa:</b> distingue qualidade da ingestão de validade do contexto em uso: um AI OS precisa tanto impedir a publicação de dados incompletos quanto definir quando uma memória ou índice antigo deve deixar de ser consultado. Uma citação correta da fonte não comprova que a regra continua vigente.</div>
+        </div>
+      </li>
 
       <li>
         <a href="https://hindsight.ai/oss/blog/2026/12/22/thoughts" target="_blank" rel="noopener">Hindsight lança Thoughts para recuperar memória conforme o trabalho do agente evolui</a>
